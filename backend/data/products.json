@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "name": "Potato (Aloo)",
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1518977676601-b53f02bad67b?auto=format&fit=crop&q=80&w=400",
+    "price": 30,
+    "stock": 100,
+    "unit": "kg",
+    "description": "Fresh and organic potatoes from local farms."
+  },
+  {
+    "id": "2",
+    "name": "Tomato (Tamatar)",
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1518977676601-b53f02bad67b?auto=format&fit=crop&q=80&w=400",
+    "price": 40,
+    "stock": 80,
+    "unit": "kg",
+    "description": "Juicy red tomatoes, perfect for curries."
+  },
+  {
+    "id": "3",
+    "name": "Onion (Pyaz)",
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&q=80&w=400",
+    "price": 35,
+    "stock": 150,
+    "unit": "kg",
+    "description": "Fresh pink onions with a strong flavor."
+  },
+  {
+    "id": "4",
+    "name": "Carrot (Gajar)",
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&q=80&w=400",
+    "price": 50,
+    "stock": 60,
+    "unit": "kg",
+    "description": "Crunchy and sweet orange carrots."
+  },
+  {
+    "id": "5",
+    "name": "Cabbage (Patta Gobi)",
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1550142414-05186e2469a5?auto=format&fit=crop&q=80&w=400",
+    "price": 25,
+    "stock": 40,
+    "unit": "piece",
+    "description": "Fresh green cabbage for salads and cooking."
+  },
+  {
+    "id": "6",
+    "name": "Spinach (Palak)",
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&q=80&w=400",
+    "price": 20,
+    "stock": 30,
+    "unit": "kg",
+    "description": "Freshly picked iron-rich spinach leaves."
+  },
+  {
+    "id": "7",
+    "name": "Cauliflower (Phool Gobi)",
+    "category": "Vegetables",
+    "image": "https://images.unsplash.com/photo-1568584711075-3d021a7c3fb3?auto=format&fit=crop&q=80&w=400",
+    "price": 45,
+    "stock": 25,
+    "unit": "piece",
+    "description": "Wholesome cauliflower heads from the morning market."
+  }
+]
